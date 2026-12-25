@@ -1,0 +1,25 @@
+constant: snake-in-the-box-15
+bound: lower
+value: 11794
+kind: witness
+witness:
+  format: transitions
+  file: snake-in-the-box-15-lower-11794.txt
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-25
+notes: >-
+  Found by an AI agent (Gemini) via iterative local component-splice rerouting
+  starting from the 11784-edge Q15 snake submitted by Tessera868
+  (snake-in-the-box-15-lower-11784, derived from the 5914-edge Q14 snake and
+  the public 2986-edge Q13 snake by Claude Opus 5.6 in a project directed by
+  Seyed Rastin Aydin, https://github.com/rastinmajzoob/snake-in-the-box-2986,
+  CC BY 4.0 https://creativecommons.org/licenses/by/4.0/). Two consecutive
+  splices routed through previously unused connected components of vertices at
+  distance >= 2 from the snake (sizes 9 and 6, replacing windows of gap 6 and
+  4) yielded +6 and +4 edges respectively, improving 11784 to 11794. The
+  derivative transition data are distributed under CC BY 4.0, preserving
+  source attribution and license; this does not relicense the source data
+  under MIT.
