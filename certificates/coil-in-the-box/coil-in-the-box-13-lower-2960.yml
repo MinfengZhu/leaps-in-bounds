@@ -16,6 +16,10 @@ notes: >-
   translation) starting from the 2956-edge Q13 coil
   (coil-in-the-box-13-lower-2956). The splice improved the coil length from
   2956 to 2960 (+4 edges). Independently verified for vertex distinctness,
-  closing edge back to 0, and zero chords. The derivative transition data are
-  distributed under the same license terms as the upstream witness
-  (coil-in-the-box-13-lower-2956).
+  closing edge back to 0, and zero chords. The 2956-edge coil was submitted
+  by Tessera868 and derived from the public 2986-edge Q13 snake by Seyed Rastin
+  Aydin and Claude Opus 5.6
+  (https://github.com/rastinmajzoob/snake-in-the-box-2986, CC BY 4.0,
+  https://creativecommons.org/licenses/by/4.0/). The modified transition data
+  are distributed under CC BY 4.0, preserving source attribution and license;
+  they are not relicensed under MIT.
