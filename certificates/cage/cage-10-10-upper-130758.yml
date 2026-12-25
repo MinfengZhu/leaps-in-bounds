@@ -1,0 +1,24 @@
+constant: cage-10-10
+bound: upper
+value: 130758
+kind: witness
+witness:
+  format: generator
+  file: cage-10-10-upper-130758.py
+  output: sparse6
+  output_sha256: "6c578cf0f8ca2a00647c779446c7be2b1b9f0f98a0801cea218d03b438baad8f"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-25
+notes: >-
+  A 10-regular graph of girth 10 on 130758 vertices (-56 from the previous
+  record 130814). Starts from the 10-regular girth-10 graph printed by
+  cage-10-10-upper-130814 (running its embedded source unchanged) and applies
+  56 additional vertex excisions, each deleting a vertex and pairing its 10
+  neighbours sequentially while maintaining distance at least 9 in the current
+  graph (so every new cycle has length at least 10). Remaining vertices are
+  renumbered in increasing order and printed as sparse6. Found by an AI agent
+  (Gemini) using a 12-thread C++ full-scan excision search and verified across
+  all 130758 vertices for exact 10-regularity and girth >= 10.
