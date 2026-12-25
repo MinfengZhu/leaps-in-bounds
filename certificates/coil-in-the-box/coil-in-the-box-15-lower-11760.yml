@@ -1,0 +1,25 @@
+constant: coil-in-the-box-15
+bound: lower
+value: 11760
+kind: witness
+witness:
+  format: transitions
+  file: coil-in-the-box-15-lower-11760.txt
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-25
+notes: >-
+  Found by an AI agent (Gemini) via iterative local window-splice DFS surgery
+  starting from the 11752-edge Q15 coil submitted by MinfengZhu
+  (coil-in-the-box-15-lower-11752, derived from Tessera868 and the public
+  2986-edge Q13 snake by Claude Opus 5.6 in a project directed by Seyed Rastin
+  Aydin, https://github.com/rastinmajzoob/snake-in-the-box-2986, CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/). Two rounds of full-sweep local
+  window replacements (window widths up to 24) improved the coil length from
+  11752 to 11758 (+6) and then to 11760 (+2, total +8 edges). Independently
+  verified for vertex distinctness, closing edge back to 0, and zero chords.
+  The derivative transition data are distributed under CC BY 4.0, preserving
+  source attribution and license; this does not relicense the source data
+  under MIT.

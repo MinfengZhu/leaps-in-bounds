@@ -1,0 +1,24 @@
+constant: snake-in-the-box-15
+bound: lower
+value: 11796
+kind: witness
+witness:
+  format: transitions
+  file: snake-in-the-box-15-lower-11796.txt
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-25
+notes: >-
+  Found by an AI agent (Gemini) via iterative local window-splice DFS surgery
+  starting from the 11794-edge Q15 snake submitted by MinfengZhu
+  (snake-in-the-box-15-lower-11794, derived from Tessera868 and the public
+  2986-edge Q13 snake by Claude Opus 5.6 in a project directed by Seyed Rastin
+  Aydin, https://github.com/rastinmajzoob/snake-in-the-box-2986, CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/). Full-sweep local window
+  replacements (window widths up to 24) improved the snake length from 11794
+  to 11796 (+2 edges). Independently verified for vertex distinctness and zero
+  chords. The derivative transition data are distributed under CC BY 4.0,
+  preserving source attribution and license; this does not relicense the source
+  data under MIT.
