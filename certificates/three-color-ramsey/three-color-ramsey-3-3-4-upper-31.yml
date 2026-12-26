@@ -1,0 +1,25 @@
+constant: three-color-ramsey-3-3-4
+bound: upper
+value: 31
+kind: lean
+lean:
+  url: https://github.com/MinfengZhu/leaps-in-bounds/blob/3e2714948bd68dff3c1f8c79190dba81163a87be/formal/LeapsInBounds/Proofs/ThreeColorUpper31.lean
+  theorem: LeapsInBounds.Proofs.ThreeColorRamseyRecurrence.upper31
+submitted_by: MinfengZhu
+date: 2026-12-26
+notes: >-
+  OpenAI Codex produced this formal proof by searching for integer
+  flag inequalities and checking finite classifications in Lean.
+  The theorem states LeapsInBounds.ThreeColorRamsey.UpperBound 3 3 4 31
+  directly, with the statement unchanged from d4b1ebb712e0ac5fd8f25950d4087c16396db77d.
+  This certifies a weaker upper bound than the published exact value of 30.
+attestation:
+  by: OpenAI Codex (author-side check for MinfengZhu)
+  checker: https://github.com/MinfengZhu/leaps-in-bounds/blob/3e2714948bd68dff3c1f8c79190dba81163a87be/formal/check31.py
+  command: cd formal && lake exe cache get && LEAN_NUM_THREADS=4 REPLAY_JOBS=2 python3 check31.py
+  notes: >-
+    The proof sources exceed 500 kB. The linked driver builds the theorem,
+    checks its statement and axiom dependencies, and uses Replay31.lean
+    to replay each proof module against its imports in the Lean kernel.
+    The allowed axioms are propext, Classical.choice and Quot.sound.
+    This is an author-side attestation. An independent rerun is welcome.
