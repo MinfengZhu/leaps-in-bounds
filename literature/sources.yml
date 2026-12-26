@@ -76,13 +76,22 @@ courties-2026-atlas-v13:
     Self-archived. Dated by the public repository commit containing the data, not internal search dates.
   added_by: MinfengZhu
 
+courties-2026-atlas-v22:
+  string: J. Courties, Atlas of lower bounds for multicolour Ramsey numbers, version 22 (2026).
+  date: '2026-11-12'
+  url: https://github.com/JuloJC/multicolour-ramsey-numbers/blob/a67c5158a8626c6647730a54d0fa08fa0e79aff4/Atlas_Ramsey_v22.pdf
+  notes: See (3,5,5) on p. 2, (4,10,10) on p. 3 and (8,10,10) on p. 4. The first coloring is in
+    ramsey-multicolour-records/library/Atome_Modele.txt, line 197. Self-archived. Dated by the public
+    repository commit containing the construction.
+  added_by: MinfengZhu
+
 courties-2026-atlas-v23:
   string: J. Courties, Nine new lower bounds for multicolour classical Ramsey numbers, and an Atlas of lower bounds,
     GitHub release v23 (2026).
   date: '2026-11-29'
   url: https://github.com/JuloJC/multicolour-ramsey-numbers/tree/9ecb9a3cf6b741e93e46c2b6dfba16269c639c27
   notes: See atlas/Atlas_up_to_10_colours_2-7.csv, rows indexed by Parameters. The explicit rows are in
-    library/Atome_Modele.txt or records/. For (4,10,10), use MODELE 4 2 and the (10,10) atom on 797 vertices.
+    library/Atome_Modele.txt or records/.
     For (5,6,10), (5,7,10) and (7,8,10), quadruple the (3,6,9), (3,7,9) and (4,8,9) atoms on 642, 880 and 2172
     vertices respectively by Xu et al. (2004), Corollary 5 (15). The same construction applies to the atoms
     on lines 493, 761, 1109 and 1217, twice on line 493 for (7,7,10). Self-archived. Dated by the public repository
