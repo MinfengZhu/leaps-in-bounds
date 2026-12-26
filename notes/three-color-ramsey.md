@@ -76,5 +76,7 @@ when a classification permits a color permutation. This reduces the
 five-subset sums to 68 masks across orders 14 through 16. For the six-vertex
 check, branch on edges in increasing order of the larger endpoint. A
 permutation that already improves the assigned prefix prunes a whole
-subtree. The [Lean proof and reproduction instructions](https://github.com/MinfengZhu/leaps-in-bounds/blob/3e2714948bd68dff3c1f8c79190dba81163a87be/formal/UPPER31.md)
-include the coverage argument and all 6,084 local checks.
+subtree. The proof stores the search tree in preorder and reconstructs
+the pruning witnesses in Lean. It checks all 6,084 representatives using
+at most 18 integer factors per root type. The decoder only produces
+candidate data. The kernel checks coverage and the resulting inequalities.
