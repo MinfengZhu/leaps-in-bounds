@@ -1,0 +1,23 @@
+constant: cage-16-11
+bound: upper
+value: 2072052
+kind: witness
+witness:
+  format: generator
+  file: cage-16-11-upper-2072052.py
+  output: sparse6
+  automorphisms: true
+  output_sha256: "101e2b01392ac8ba6bda23b0fa9bebbd22078cd3a605518613dcc572b3013f0e"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  In Hashimoto's H_1(16) excise the twelve surviving conic points (t,0,1,0,0,t^2,0). On each point
+  label its remaining lines by i via the second point (0,ti,0,t,1,0,i) in the ambient hexagon, and
+  match i with i+t over GF(16). Projection between two such pencils preserves the label. Distinct
+  nonzero t therefore never match the same pair, preventing 10-cycles. The Frobenius map and a root
+  element preserve the construction. The hexagon code is adapted from calderaprime's
+  cage-17-11-upper-2232832 and the induced subgraph from himin397's cage-16-12-upper-2072064. OpenAI
+  Codex devised and checked this variant.

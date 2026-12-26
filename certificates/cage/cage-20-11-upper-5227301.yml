@@ -1,0 +1,22 @@
+constant: cage-20-11
+bound: upper
+value: 5227301
+kind: witness
+witness:
+  format: generator
+  file: cage-20-11-upper-5227301.py
+  output: sparse6
+  automorphisms: true
+  output_sha256: "5d8075b8ba617854ce41b8f54a3e4ccf95aa3b134779a0cec94b8cbcd361c990"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  Using the hexagon routines of calderaprime's cage-18-11-upper-3016986, excise the 19 conic points
+  (t,1,0,0,-t^2,0,0) of H(19). Label each incident line by g/f using the second point
+  (0,0,tg,-tf,0,f,g). At t pair infinity with t and pair each other i with 2t-i. Projection between
+  pencils preserves labels and the 19 matchings are disjoint, so two new edges cannot form a 10-cycle.
+  The construction is preserved by simultaneous translation and dilation of point and line labels and
+  a central involution. OpenAI Codex devised and checked this variant.

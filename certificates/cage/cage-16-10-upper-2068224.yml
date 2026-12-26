@@ -1,0 +1,23 @@
+constant: cage-16-10
+bound: upper
+value: 2068224
+kind: witness
+witness:
+  format: generator
+  file: cage-16-10-upper-2068224.py
+  output: sparse6
+  automorphisms: true
+  output_sha256: "ca9aeb61e768ffbbfcc5876a58b2c027ab55fa8c329b9d4f5c7512f0ed2a92c8"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  Use Hashimoto's H_1(16) as in himin397's cage-16-12-upper-2072064 and the field and hexagon code
+  from calderaprime's cage-17-11-upper-2232832. Excise all 3840 surviving lines of the elliptic
+  section a+c+8f=0 over GF(16). Their sets of 16 remaining points are disjoint. On each line use the
+  labels c/(a+c+f) and pair i with i XOR 1. The labels are preserved by the two supplied
+  automorphisms. Distinct selected lines are opposite in the original hexagon, so two added edges on
+  different lines need two paths each of length at least four to form a cycle. OpenAI Codex devised
+  and checked this variant.
