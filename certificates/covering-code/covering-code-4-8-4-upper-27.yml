@@ -1,0 +1,42 @@
+constant: covering-code-4-8-4
+bound: upper
+value: 27
+kind: witness
+witness:
+  format: codewords
+  data: |-
+    00020000
+    00111233
+    01100012
+    01230220
+    02312113
+    03002201
+    03223332
+    10113213
+    10332122
+    11313301
+    12030333
+    12121121
+    13201010
+    13302230
+    20132311
+    21003130
+    21222003
+    22201202
+    23010022
+    23320200
+    30210131
+    30301323
+    31021212
+    32112320
+    32323021
+    32331032
+    33133103
+notes: >-
+  OpenAI Codex used adaptive weighted local search starting from the 28-word certificate by pinetail-a. The search favors moves that repair persistent uncovered strings while minimizing the loss of uniquely covered strings.
+
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
