@@ -1,0 +1,5 @@
+target 6 groups <= 6 possible False group choices 841 states 269
+target 10 groups <= 6 possible False group choices 841 states 87
+seed 202 graph has no K7
+seed 202 complement has no K7
+Atlas v26 (6,7,10;5858) matches at all 5857 distances

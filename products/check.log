@@ -1,0 +1,33 @@
+target 4 groups <= 4 possible False group choices 28 states 8
+target 10 groups <= 8 possible False group choices 14 states 4
+Seed pinned to repository-verified ramsey-9-10-lower-581
+seed ramsey-9-10-lower-581.g6 OK
+PASS 4-10-10 4061 edges 8239770 xz e5efab1be7770a0afdee3fe0e1bcaaff193551090fc8ff90d34a8535208e6f5e
+target 5 groups <= 5 possible False group choices 402 states 38
+target 10 groups <= 6 possible False group choices 108 states 73
+seed ramsey-7-7-lower-205.g6 OK
+PASS 5-7-10 3673 edges 6739956 xz d7ce0d5b088ee3beedb7fbba246745da908cc8311f9325a4d0144c4ec0d91c5e
+target 7 groups <= 7 possible False group choices 6890 states 496
+target 10 groups <= 6 possible False group choices 1131 states 567
+seed ramsey-4-7-lower-49.g6 OK
+PASS 4-7-10 1873 edges 1751256 xz 68402a55cf3dd9762e1a655b95a6e50529d6ec765fe2a5ae00d83e55c32f3f00
+target 7 groups <= 7 possible False group choices 6890 states 496
+target 10 groups <= 6 possible False group choices 1131 states 567
+seed ramsey-7-7-lower-205.g6 OK
+PASS 7-7-10 7957 edges 31644990 xz 1ac9eaf2f0689ce4cf86db6cd742aa6fdae9468addd796dc263d8ddc45e3caba
+target 6 groups <= 6 possible False group choices 841 states 269
+target 10 groups <= 6 possible False group choices 841 states 87
+seed ramsey-4-7-lower-49.g6 OK
+PASS 4-6-10 1393 edges 968136 xz da40f39e757c00b3eba77b40c22ed17e9d131eae4b451eb2097caa4090e6665e
+target 6 groups <= 6 possible False group choices 841 states 269
+target 10 groups <= 6 possible False group choices 841 states 87
+seed ramsey-6-7-lower-116.g6 OK
+PASS 6-6-10 3336 edges 5559445 xz 946849696957f9215b7bccf1d86af76e46152322cebbdef56a24477ada91f7f3
+target 6 groups <= 6 possible False group choices 841 states 269
+target 10 groups <= 6 possible False group choices 841 states 87
+seed ramsey-7-7-lower-205.g6 OK
+PASS 6-7-10 5917 edges 17496570 xz 6cb43f66e61811eb4620618208b232e7bd7affb53cb4f83c1b130e0623a2c54b
+target 6 groups <= 6 possible False group choices 841 states 269
+target 10 groups <= 6 possible False group choices 841 states 87
+seed ramsey-7-8-lower-219.g6 OK
+PASS 6-8-10 6323 edges 19980681 xz 44a479d7216f481a5e6bc6b549ad6c2d34a84234ff4b39a28432f2d5bc3c43c5
