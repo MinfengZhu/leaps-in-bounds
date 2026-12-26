@@ -1,0 +1,14 @@
+constant: three-color-ramsey-3-3-6
+bound: upper
+value: 93
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.ThreeColorRamseyRecurrence
+  theorem: LeapsInBounds.Proofs.ThreeColorBatch.upper_3_3_6
+submitted_by: MinfengZhu
+date: 2026-12-26
+notes: >-
+  OpenAI Codex formalized the classical three-color neighborhood recurrence,
+  with a degree parity refinement, using the repository's two-color Ramsey proofs.
+  The seed R(3,3,4) <= 32 uses a local SAT refutation and double counting.
+  No claim of literature priority.
