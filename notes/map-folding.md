@@ -97,6 +97,23 @@ For foldings `s` of the strip of `n` and `t` of the strip of `m` (levels `s(j)`,
 - Plain witnesses list the first products in lexicographic order, as many as fit in about 430 kB with xz (80000 to 120000). The checker accepts cells as comma-separated decimals for maps of more than 36 cells.
 - Generators print many more. The generator lists the foldings of the shorter strip, loops over those of the longer strip as a depth-first search finds them, and writes each row once per strip folding, so that each product is a join of the rows in the order of the other strip folding; it takes seconds. With the streaming checker, maps of more than 36 cells are written with two base-36 characters per cell, and the number printed is set by checking time, about 5 minutes each: all 2 s(m) s(n) products where that fits (3 × 15: 62,432,280; 4 × 9, 4 × 11 to 4 × 14; 5 × 9 to 5 × 13; 6 × 8 to 6 × 12; 7 × 8 to 7 × 11), and otherwise as many as fit, half of each kind, from 133 million for 3 × 16 down to 51 million for 7 × 18. Checking runs at about 170,000 stacks a second for 7 × 18 (126 cells) on an 8-core laptop, faster for smaller maps. Verified two at a time, they took 9 s to 15 minutes each (most 4 to 10 minutes). The earlier generators of this kind were limited to 200 MB of output (500,000 to 1,590,000 products).
 
+## Extending boundary cells with rooted strips
+
+Write F(a,b) for the number of stacks, S(t) for a strip of t stamps and E(k) = S(k+2)/(k+2). For a,b at least 2, m at least a and n at least b, a construction gives
+
+    F(m,n) >= m n F(a,b) E(m-a) E(n-b) / (a b).
+
+Root each stack at the top left cell. A circular shift preserves interleaving of the endpoints of every pair of creases. Since the cells have distinct labels, each circular order has exactly as many linear representatives as cells.
+
+To add k columns, take a strip on cells 0 through k+1, root it at 0 and remove the dummy cell 0. There are E(k) possible remaining orders. In each row replace its last cell by a contiguous block in that order, reversed on alternate rows. Label 1 denotes the old last cell and 2 through k+1 the new cells in increasing column order.
+
+- Old endpoints retain their relative order. Inside each block the strip condition rules out horizontal crossings. The only old horizontal crease entering the block ends at label 1. Its outside endpoint plays the role of the dummy cell, so the same strip condition applies. Translating the column indices shifts both parities together. Separate blocks cannot interleave.
+- Each old vertical crease in the last column becomes a family of edges between two oppositely ordered blocks. They nest. Other vertical creases on that side have no endpoint inside either block and retain their former crossing relation with this family.
+
+Deleting the new columns recovers the seed, and the first row's last block recovers the strip order. Thus the construction is injective. Transpose to add the rows and undo these steps in reverse order to decode. Finally count all m n shifts. When testing multiple seed sizes, take the best result separately for each target, since outputs from different seeds may coincide.
+
+For a small regression test, enumerate rooted seeds and rooted strips by permutations and test every output for interleaving and duplication. The numbers of distinct rooted outputs for (seed rows, seed columns, added rows, added columns) were 8 for (2,2,1,1), 80 for (2,2,2,3), 200 for (2,3,1,3), 2432 for (3,3,2,2), 320 for (2,4,2,1) and 132 for (2,2,0,5). A Lean version would need the injection and certified counts for the seed and strips.
+
 ## Pitfalls
 
 - A table on Code Golf Stack Exchange (question 276709) has 4 × 5 to 4 × 8, 4 × 10, 5 × 6 to 5 × 8 and 6 × 7, but its 4 × 9 entry conflicts with its 9 × 4 entry.
