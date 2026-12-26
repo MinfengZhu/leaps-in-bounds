@@ -1,0 +1,13 @@
+constant: three-color-ramsey-3-6-7
+bound: lower
+value: 405
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-6-7-lower-405.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: courties-2026-atlas-v13
+notes: Codex expanded the first row in Julien Courties’s Atlas v23, library/Atome_Modele.txt,
+  ATOME 3,6,7 with 403 digits. Edge (i,j), i < j, takes digit j - i, counting from 1. The
+  earlier numerical deduction, when applicable, is in the Atlas v13 CSV.

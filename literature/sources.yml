@@ -1,3 +1,291 @@
+# Three-color Ramsey numbers (original papers and surveys)
+
+exoo-1987-ramsey:
+  string: G. Exoo, Constructing Ramsey Graphs with a Computer, Congressus Numerantium 59 (1987), 31–36.
+  date: '1987'
+  url: https://doi.org/10.37236/21
+  notes: Attribution from Small Ramsey Numbers, revision 18, Table XIb [Ex2]. The link is to the survey. See also
+    Robertson, arXiv:math/9811117, p. 5 [E2, KLR], and the independent construction in Kreher, Li and Radziszowski
+    (1988), Table III.
+  added_by: MinfengZhu
+
+kreher-li-radziszowski-1988:
+  string: D. L. Kreher, Wei Li and S. P. Radziszowski, Lower Bounds for Multi-Colored Ramsey Numbers From Group
+    Orbits, Journal of Combinatorial Mathematics and Combinatorial Computing 4 (1988), 87–95.
+  date: '1988'
+  url: https://combinatorialpress.com/article/jcmcc/Volume%2004/vol-004-paper%209.pdf
+  notes: The abstract gives R(3,4,4) ≥ 55. Tables III and V give cyclic colorings for R(3,3,5) ≥ 45 and R(3,4,4)
+    ≥ 55. The survey credits the former bound to Exoo (1987).
+  added_by: MinfengZhu
+
+hill-irving-1982:
+  string: R. Hill and R. W. Irving, On Group Partitions Associated with Lower Bounds for Symmetric Ramsey Numbers,
+    European Journal of Combinatorics 3 (1982), 35–50.
+  date: 1982-03
+  url: https://www.sciencedirect.com/science/article/pii/S0195669882800073
+  notes: R(4,4,4) ≥ 128 is credited to [HiIr] in Small Ramsey Numbers, revision 18, Table XIa and [HI] in Kreher,
+    Li and Radziszowski (1988), p. 87.
+  added_by: MinfengZhu
+
+su-luo-zhang-li-1999:
+  string: Su Wenlong, Luo Haipeng, Zhang Zhengyou and Li Guiqing, New Lower Bounds of Fifteen Classical Ramsey Numbers,
+    Australasian Journal of Combinatorics 19 (1999), 91–99.
+  date: '1998'
+  url: https://ajc.maths.uq.edu.au/pdf/19/ajc-v19-p91.pdf
+  notes: Abstract, p. 91. The four three-color bounds were already listed with attribution to this paper as [SLZL]
+    by A. Robertson, arXiv:math/9811117, p. 5, in 1998.
+  added_by: MinfengZhu
+
+exoo-2010-three-colors:
+  string: G. Exoo, Indiana State University, personal communication (2010–2011), three-color Ramsey constructions.
+  date: '2010'
+  url: https://cs.indstate.edu/ge/RAMSEY/
+  notes: '[Ex17] in Small Ramsey Numbers, revision 18, Table XIb. As for [Ex16], dated by the first year in the
+    survey’s range. The author posts matrices g345.88.20 and r346.116.'
+  added_by: MinfengZhu
+
+exoo-2012-three-colors:
+  string: G. Exoo, Indiana State University, personal communication (2012–2013), three-color Ramsey constructions.
+  date: '2012'
+  url: https://cs.indstate.edu/ge/RAMSEY/
+  notes: '[Ex18] in Small Ramsey Numbers, revision 18, Table XIb. As for [Ex16], dated by the first year in the
+    survey’s range. The author posts matrices r337.84 and r338.102.'
+  added_by: MinfengZhu
+
+boza-2026-three-colors:
+  string: L. Boza, New Upper Bounds for the Classical Ramsey Numbers R(4,4,4), R(3,4,5) and R(3,3,6), arXiv:2603.10851
+    (2026).
+  date: '2026-03-11'
+  url: https://arxiv.org/abs/2603.10851
+  notes: Theorems 2.2, 2.3 and 2.4 in v1 and v2 give 229, 157 and 91. In particular, 157 is proved in Theorem 2.3,
+    despite also appearing instead of 158 in the introductory list of previous results.
+  added_by: MinfengZhu
+
+courties-2026-atlas-v13:
+  string: J. Courties, Nine new lower bounds for multicolour classical Ramsey numbers, and an Atlas of lower bounds,
+    GitHub release v13 (2026).
+  date: '2026-11-06'
+  url: https://github.com/JuloJC/multicolour-ramsey-numbers/tree/1ea12a283eba849c19650976307c3c83b8a08d04
+  notes: The Section 1 table in README.md gives the initial four three-color records with explicit files in records/.
+    Other rows in atlas/Atlas_up_to_10_colours_2-7.csv explicitly evaluate quadrupling. For (5,7,8), (5,9,10),
+    (7,8,9) and (9,9,10), see bricks/bricks_vectors.txt lines 156, 166, 202, 224 and 228 and Xu et al. (2004),
+    Corollary 5 (15), p. 16. The Atlas labels the quadrupling rule Theorem 7.
+    Additional numerical rows use the templates on lines 76, 202, 206, 212, 222, 224, 226 and 228, the atoms on lines 150,
+    162, 184, 186 and 188 or the stated Ramsey graph seeds. For (7,9,9) an explicit copy of Rowley’s seed
+    is also available in the v23 library as the (3,7,7) atom on 673 vertices.
+    Self-archived. Dated by the public repository commit containing the data, not internal search dates.
+  added_by: MinfengZhu
+
+courties-2026-atlas-v23:
+  string: J. Courties, Nine new lower bounds for multicolour classical Ramsey numbers, and an Atlas of lower bounds,
+    GitHub release v23 (2026).
+  date: '2026-11-29'
+  url: https://github.com/JuloJC/multicolour-ramsey-numbers/tree/9ecb9a3cf6b741e93e46c2b6dfba16269c639c27
+  notes: See atlas/Atlas_up_to_10_colours_2-7.csv, rows indexed by Parameters. The explicit rows are in
+    library/Atome_Modele.txt or records/. For (4,10,10), use MODELE 4 2 and the (10,10) atom on 797 vertices.
+    For (5,6,10), (5,7,10) and (7,8,10), quadruple the (3,6,9), (3,7,9) and (4,8,9) atoms on 642, 880 and 2172
+    vertices respectively by Xu et al. (2004), Corollary 5 (15). The same construction applies to the atoms
+    on lines 493, 761, 1109 and 1217, twice on line 493 for (7,7,10). Self-archived. Dated by the public repository
+    commit containing the data, not internal search dates.
+  added_by: MinfengZhu
+
+courties-2026-atlas-v25:
+  string: J. Courties, Nine new lower bounds for multicolour classical Ramsey numbers, and an Atlas of lower bounds,
+    GitHub release v25 (2026).
+  date: '2026-11-30'
+  url: https://github.com/JuloJC/multicolour-ramsey-numbers/tree/8bb2cc874ab27f7509cdb3de84b8e941063d4c9c
+  notes: See atlas/Atlas_up_to_10_colours_2-7.csv, rows indexed by Parameters. Each cited three-color bound has
+    a corresponding explicit first row in library/Atome_Modele.txt (ATOME, followed by the parameters and one digit
+    per distance) or records/. Self-archived. Dated by the public repository commit containing the data, not internal
+    search dates.
+  added_by: MinfengZhu
+
+courties-2026-atlas-v26:
+  string: J. Courties, Nine new lower bounds for multicolour classical Ramsey numbers, and an Atlas of lower bounds,
+    GitHub release v26 (2026).
+  date: '2026-12-23'
+  url: https://github.com/JuloJC/multicolour-ramsey-numbers/tree/5c7cd543330182e8e0fc291b35d57fcbc3673cd3
+  notes: See atlas/Atlas_up_to_10_colours_2-7.csv, rows indexed by Parameters. The direct constructions are in
+    library/Atome_Modele.txt (ATOME, followed by the parameters and one digit per distance) or records/.
+    For (7,8,9), (5,6,10) and (6,7,9), quadruple the (5,7,7), (3,6,9) and (5,6,6) atoms on 1824,
+    652 and 1043 vertices respectively by Xu et al. (2004),
+    Corollary 5 (15), p. 16. Self-archived. Dated by the public repository commit.
+  added_by: MinfengZhu
+
+mitchell-2026-blowups:
+  string: W. Mitchell, Non-Circulant (3t+1)-Blowups, Decupling, and Explicit Lower Bounds R(4, 4, 5) >= 161 and
+    R(4, 4, 6) >= 205, with Pure-Kernel Lean 4 Proofs, Zenodo (2026).
+  date: '2026-12-16'
+  url: https://doi.org/10.5281/zenodo.25281550
+  notes: Self-archived. The DataCite abstract gives both values. The author posted the explicit color classes at
+    https://www.ramseygraphs.org/coloring/4-4-5-160-1 and https://www.ramseygraphs.org/coloring/4-4-6-204-1 (Theorems
+    4 and 5).
+  added_by: MinfengZhu
+
+rowley-2022-v1:
+  string: F. Rowley, Improved Lower Bounds for Multicolour Ramsey Numbers using SAT-Solvers, arXiv:2203.13476v1
+    (2022).
+  date: '2022-03-25'
+  url: https://arxiv.org/abs/2203.13476v1
+  notes: The v1 abstract already gives R(3,6,6) ≥ 338. The existing rowley-2022 entry is dated by v2 for the later
+    R(3,7,7) result.
+  added_by: MinfengZhu
+
+rowley-2022-v3:
+  string: F. Rowley, Improved Lower Bounds for Multicolour Ramsey Numbers using SAT-Solvers, arXiv:2203.13476v3
+    (2022).
+  date: '2022-09-18'
+  url: https://arxiv.org/abs/2203.13476v3
+  notes: Page 6 gives (9,9,3;1843) and (3,8,8;940), absent from v1 and v2. The latter is also in the v3 abstract.
+    Section 7, p. 8 also gives R(9,9,9) ≥ 15041 and a (9,8,8;10768) coloring. The incorrect R(8,8,8)
+    claim is excluded. See the correction in v4.
+  added_by: MinfengZhu
+
+dauth-2026-three-colors:
+  string: L. Dauth, Neighbourhood counting and new bounds for small three-colour Ramsey numbers, GitHub preprint
+    and ancillary files (2026).
+  date: '2026-10-23'
+  url: https://github.com/Lachy-Dauth/ramsey-neighbourhood-counting/tree/b249ed3cc79abee0f325c01c39065b7d406a3db9
+  notes: Self-archived. Initial commit date for the explicit constructions in ancillary/circulants.json and ancillary/extension_r3315/.
+    See Table 2 and Section 9 of the October 26 revision. Only the constructive lower bounds are recorded.
+  added_by: MinfengZhu
+
+beisel-2026-three-colors:
+  string: C. J. Beisel, New lower bounds for multicolor Ramsey numbers from copy constructions, structured search
+    and crossover, draft and explicit colorings, Ramsey Graph Repository (2026).
+  date: '2026-11-29'
+  url: https://www.ramseygraphs.org/pdf/1/beisel-2026-multicolor-lower-bounds.pdf
+  notes: Self-archived. Table 1, p. 2, and the author’s upload date for the explicit colorings. For k = 12, 13,
+    15, 16 the graphs are at https://www.ramseygraphs.org/coloring/3-3-k-n-1 with k, n replaced by 12, 210 or 13,
+    234 or 15, 312 or 16, 360. For k = 14, the uploaded 270-vertex graph is weaker than the stated bound of 277,
+    which uses Theorem 1 with the explicit 46-vertex base in ramsey-3-11-lower-47.
+  added_by: MinfengZhu
+
+gonzalez-2026-r3310:
+  string: J. Gonzalez, Constructive Proof of R(3, 3, 10) >= 152 (Explicit Circulant 3-Coloring of K_151), Zenodo
+    (2026).
+  date: '2026-12-07'
+  url: https://doi.org/10.5281/zenodo.24912268
+  notes: The DataCite abstract states the result. The author posted the color classes at https://www.ramseygraphs.org/coloring/3-3-10-151-1
+    with a reference to this deposit and a note on AI assistance.
+  added_by: MinfengZhu
+
+luo-su-1998-r339:
+  string: Luo Haipeng and Su Wenlong, New Lower Bound of Classical Three-color Ramsey Number R(3,3,9) (in Chinese),
+    Guangxi Computer Application 1 (1998), 17–19.
+  date: '1998'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v5-1998.pdf#page=11
+  notes: Attribution via Small Ramsey Numbers, revision 5, p. 11. The link goes to the survey. [LS2]. See also Su
+    et al. (1999), p. 92 for the earlier bound of 90.
+  added_by: MinfengZhu
+
+luo-su-1998-r3311:
+  string: Luo Haipeng and Su Wenlong, New Lower Bound of Classical Three-color Ramsey Number R(3,3,11) (in Chinese),
+    Journal of Guangxi Academy of Sciences 14(3) (1998), 1–3.
+  date: '1998'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v5-1998.pdf#page=11
+  notes: Attribution via Small Ramsey Numbers, revision 5, p. 11. The link goes to the survey. [LS3]. See also Su
+    et al. (1999), p. 92 for the earlier bound of 108.
+  added_by: MinfengZhu
+
+robertson-1999-thesis:
+  string: A. Robertson, Some Results in Ramsey Theory, PhD thesis, Department of Mathematics, Temple University
+    (1999).
+  date: '1999'
+  url: https://cst.temple.edu/sites/cst/files/Robertson.pdf#page=7
+  notes: The abstract gives R(3,3,6) ≥ 60 and R(3,3,11) ≥ 141. See also Small Ramsey Numbers, revision 6, p. 14
+    [Rob3].
+  added_by: MinfengZhu
+
+wu-su-luo-2000:
+  string: Wu Kang, Su Wenlong and Luo Haipeng, New Lower Bounds for 8 Classical Multicolor Ramsey Numbers (in Chinese),
+    Journal of Guangxi Academy of Sciences 16(2) (2000), 63–64.
+  date: '2000'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v7-2000.pdf#page=15
+  notes: Attribution via Small Ramsey Numbers, revision 7, p. 15. The link goes to the survey. [WSL] for R(3,3,k)
+    with k = 7, 12, 13.
+  added_by: MinfengZhu
+
+zhang-su-luo-2001:
+  string: Zhang Zhengyou, Su Wenlong and Luo Haipeng, Edge Coloration of Complete Graph K97 and New Lower Bounds
+    of Four Ramsey Numbers (in Chinese), Application Research of Computers 18(6) (2001), 29–31, 57.
+  date: '2001'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v9-2002.pdf#page=17
+  notes: Attribution via Small Ramsey Numbers, revision 9, p. 17. The link goes to the survey. [ZSL] for R(3,3,8)
+    ≥ 98.
+  added_by: MinfengZhu
+
+exoo-2002-three-colors:
+  string: G. Exoo, Indiana State University, personal communication (2002–2004), Ramsey constructions.
+  date: '2002'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v9-2002.pdf#page=17
+  notes: Attribution via Small Ramsey Numbers, revision 9, p. 17. The link goes to the survey. [Ex16] gives R(3,3,7)
+    ≥ 79 in revision 9 (2002) and ≥ 81 in revision 11, p. 26. The later revision groups the communications over
+    2002–2004. Dated by the first year of the range.
+  added_by: MinfengZhu
+
+xu-xie-2002-multicolor:
+  string: Xu Xiaodong and Xie Zheng, A Constructive Approach for the Lower Bounds on Multicolor Ramsey Numbers,
+    manuscript (2002).
+  date: '2002'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v9-2002.pdf#page=17
+  notes: Attribution via Small Ramsey Numbers, revision 9, p. 17. The link goes to the survey. [XX2] for R(3,3,k)
+    with k = 10–13 and the diagonal cases k = 8 and 9. Revision 10, p. 19 also credits the improved 5384 to [XX2].
+    Distinct from the two-color manuscript [XX1].
+  added_by: MinfengZhu
+
+exoo-radziszowski-2002:
+  string: G. Exoo and S. P. Radziszowski, Constructive and Asymptotic Lower Bounds on Classical Multicolor Ramsey
+    Numbers, manuscript (2002).
+  date: '2002'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v9-2002.pdf#page=17
+  notes: Attribution via Small Ramsey Numbers, revision 9, p. 17. The link goes to the survey. [ExRa] for R(5,5,5)
+    ≥ 415. See also Xu, Xie, Exoo and Radziszowski (2004), Table I.
+  added_by: MinfengZhu
+
+xu-2004-r777:
+  string: Xu Xiaodong, personal communication (2004), three-color Ramsey construction.
+  date: '2004'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v10-2004.pdf#page=19
+  notes: Attribution via Small Ramsey Numbers, revision 10, p. 19. The link goes to the survey. [Xu] for R(7,7,7)
+    ≥ 3214. Later published by Xu and Radziszowski in An Improvement to Mathon’s Cyclotomic Ramsey Colorings (2009),
+    [XuR1] in revision 13.
+  added_by: MinfengZhu
+
+luo-su-shen-2004:
+  string: Luo Haipeng, Su Wenlong and Shen Yun-Qiu, New Lower Bounds for Two Multicolor Classical Ramsey Numbers,
+    Radovi Matematički 13 (2004), 15–21.
+  date: '2004'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v11-2006.pdf#page=26
+  notes: Attribution via Small Ramsey Numbers, revision 11, p. 26. The link goes to the survey. [LSS2] for R(3,3,12)
+    ≥ 182 and R(3,3,13) ≥ 212.
+  added_by: MinfengZhu
+
+exoo-2017-three-colors:
+  string: G. Exoo, Indiana State University, personal communication (2017–2019), three-color Ramsey construction.
+  date: '2017'
+  url: https://www.combinatorics.org/files/Surveys/ds1/ds1v16-2021.pdf#page=42
+  notes: Attribution via Small Ramsey Numbers, revision 16, p. 42. The link goes to the survey. [Ex23] for R(5,5,5)
+    ≥ 454. Dated by the first year of the range, as for [Ex16].
+  added_by: MinfengZhu
+
+rowley-2019-further:
+  string: F. Rowley, Some further results in Ramsey graph construction, arXiv:1912.01143v1 (2019).
+  date: '2019-12-03'
+  url: https://arxiv.org/abs/1912.01143v1
+  notes: The abstract gives R(8,8,8) ≥ 6132 using a graph on 6131 vertices. See also Small Ramsey Numbers, revision
+    16, p. 42 [Row2].
+  added_by: MinfengZhu
+
+rowley-2026-corrections:
+  string: F. Rowley, private communication to J. Courties, 30 November 2026, corrections to two multicolor Ramsey
+    numbers.
+  date: '2026-11-30'
+  url: https://github.com/JuloJC/multicolour-ramsey-numbers/tree/8bb2cc874ab27f7509cdb3de84b8e941063d4c9c/CHANGELOG.md
+  notes: See the v24 correction in the Atlas changelog and the v25 Atlas CSV for (8,8,8) and (3,10,10). The corrected
+    bounds are 6534 and 2481. The former is also proved in arXiv:2203.13476v4, p. 8.
+  added_by: MinfengZhu
+
 #####################
 # Secondary sources #
 #####################

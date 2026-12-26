@@ -1,0 +1,12 @@
+constant: three-color-ramsey-3-3-5
+bound: lower
+value: 45
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-3-5-lower-45.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: kreher-li-radziszowski-1988
+notes: Codex transcribed row 1 of Table III, p. 93 of Kreher, Li and Radziszowski. The three
+  columns give the cyclic distances for colors 0, 1 and 2 in that order.

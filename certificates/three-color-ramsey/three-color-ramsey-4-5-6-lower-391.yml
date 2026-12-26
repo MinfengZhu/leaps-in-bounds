@@ -1,0 +1,13 @@
+constant: three-color-ramsey-4-5-6
+bound: lower
+value: 391
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-4-5-6-lower-391.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: courties-2026-atlas-v23
+notes: Codex converted Julien Courties’s Atlas v23 coloring (library/Atome_Modele.txt, ATOME
+  4,5,6 with 389 digits) to upper-triangle edge order. For a first row, the edge i < j takes
+  the digit at distance j - i.

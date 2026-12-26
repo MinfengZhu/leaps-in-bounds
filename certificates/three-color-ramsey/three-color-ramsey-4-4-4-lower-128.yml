@@ -1,0 +1,13 @@
+constant: three-color-ramsey-4-4-4
+bound: lower
+value: 128
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-4-4-4-lower-128.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: hill-irving-1982
+notes: Codex reconstructed the standard cubic residue coloring of K127. For x < y the color
+  is the exponent of 3 giving y - x modulo 127, reduced modulo 3. See also https://www.ramseygraphs.org/coloring/4-4-4-127-1
+  .

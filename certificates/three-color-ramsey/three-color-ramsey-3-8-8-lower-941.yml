@@ -1,0 +1,12 @@
+constant: three-color-ramsey-3-8-8
+bound: lower
+value: 941
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-8-8-lower-941.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: rowley-2022-v3
+notes: Rowley’s cyclic coloring, transcribed by Codex from the copy attributed to Rowley
+  in Julien Courties’s Atlas v23, library/Atome_Modele.txt, ATOME 3,8,8 with 939 digits.

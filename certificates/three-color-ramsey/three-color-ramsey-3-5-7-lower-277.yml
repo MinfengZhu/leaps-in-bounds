@@ -1,0 +1,13 @@
+constant: three-color-ramsey-3-5-7
+bound: lower
+value: 277
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-5-7-lower-277.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: courties-2026-atlas-v23
+notes: Codex converted Julien Courties’s Atlas v23 coloring (records/R_3_5_7_n276_firstrow.txt)
+  to upper-triangle edge order. For a first row, the edge i < j takes the digit at distance
+  j - i.

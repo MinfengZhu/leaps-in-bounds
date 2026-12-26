@@ -1,0 +1,12 @@
+constant: three-color-ramsey-3-3-9
+bound: lower
+value: 133
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-3-9-lower-133.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: dauth-2026-three-colors
+notes: Codex expanded the circular distance sets A and B in Dauth’s ancillary/circulants.json,
+  assigning colors 0 and 1 respectively and color 2 to remaining distances.

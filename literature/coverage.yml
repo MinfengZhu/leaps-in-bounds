@@ -650,3 +650,43 @@ covering-design:
   - "arXiv was searched through 2026-12-17: Krug (arXiv:2607.23766) proves C(12,6,4) = 41, after the freeze, with C(13,7,5) >= 77 and C(14,8,6) >= 135 as corollaries; Bertram's independent proof is self-archived on GitHub only. Requeijo (arXiv:2610.31696) and Horsley and Singh (arXiv:1706.06825) have nothing in range."
 
   - "coveringrepository.com, the successor site (blocked to automated access), was read only as a table of sizes the user downloaded (CoveringRepositoryArchiveVKT.txt): it agrees with the repository on every size in range except C(15,7,5) <= 186 (the repository has 189). That bound is recorded with the date of a download of the same table, 2026-10-24, read in van-staden-2026-covering-design-records; its finder isn't known here."
+three-color-ramsey:
+  status: partial
+  reviewed: 2026-12-26
+  sources:
+  - ejc-ds1-small-ramsey-numbers
+  - kreher-li-radziszowski-1988
+  - su-luo-zhang-li-1999
+  - exoo-tatarevic-2015
+  - boza-2026-three-colors
+  - courties-2026-atlas-v13
+  - courties-2026-atlas-v23
+  - courties-2026-atlas-v25
+  - courties-2026-atlas-v26
+  - rowley-2022-v1
+  - rowley-2022-v3
+  - xu-xie-e-r-2004
+  - dauth-2026-three-colors
+  - beisel-2026-three-colors
+  - ejc-ds1-r0-small-ramsey-numbers
+  - ejc-ds1-r3-small-ramsey-numbers
+  - ejc-ds1-r9-small-ramsey-numbers
+  - ejc-ds1-r10-small-ramsey-numbers
+  - ejc-ds1-r11-small-ramsey-numbers
+  - ejc-ds1-r14-small-ramsey-numbers
+  - ejc-ds1-r15-small-ramsey-numbers
+  - ejc-ds1-r5-small-ramsey-numbers
+  - ejc-ds1-r6-small-ramsey-numbers
+  - ejc-ds1-r7-small-ramsey-numbers
+  - ejc-ds1-r13-small-ramsey-numbers
+  - ejc-ds1-r16-small-ramsey-numbers
+  - ejc-ds1-r17-small-ramsey-numbers
+  - robertson-1999-thesis
+  - rowley-2019
+  - rowley-2019-further
+  gaps:
+  - "Reviewed selected three-color cases in the listed DS1 revisions, historical diagonal and off-diagonal tables,\
+    \ Dauth Table 2, Beisel Table 1 and Atlas entries through v26, including deductions by composition and quadrupling.\
+    \ All triples with 3 \u2264 a \u2264 b \u2264 c \u2264 10 except (3,3,3) now have at least one literature lower\
+    \ bound. Some original papers are known through the survey only. Earlier steps, additional large colorings and\
+    \ recurrence bounds still need review."

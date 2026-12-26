@@ -1,0 +1,12 @@
+constant: three-color-ramsey-3-4-6
+bound: lower
+value: 117
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-4-6-lower-117.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: exoo-2010-three-colors
+notes: Codex transcribed Geoffrey Exoo’s matrix at https://cs.indstate.edu/ge/RAMSEY/r346.116
+  by taking the strict upper triangle in row order.

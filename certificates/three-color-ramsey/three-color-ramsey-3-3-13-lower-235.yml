@@ -1,0 +1,13 @@
+constant: three-color-ramsey-3-3-13
+bound: lower
+value: 235
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-3-13-lower-235.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: beisel-2026-three-colors
+notes: Codex implemented Theorem 1 on pp. 2–3 of Beisel’s draft with t = 6 and the base
+  graph of ramsey-3-10-lower-40. Each base vertex produces six copies indexed by a pair
+  in {0,1} × Z/3Z.

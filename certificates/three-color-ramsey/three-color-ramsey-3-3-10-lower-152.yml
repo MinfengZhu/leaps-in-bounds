@@ -1,0 +1,12 @@
+constant: three-color-ramsey-3-3-10
+bound: lower
+value: 152
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-3-10-lower-152.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: gonzalez-2026-r3310
+notes: Codex converted the explicit graph6 color classes uploaded by Jeremy Gonzalez at
+  https://www.ramseygraphs.org/coloring/3-3-10-151-1 to lexicographic edge order.

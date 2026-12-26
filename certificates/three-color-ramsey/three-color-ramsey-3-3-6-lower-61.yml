@@ -1,0 +1,12 @@
+constant: three-color-ramsey-3-3-6
+bound: lower
+value: 61
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-3-6-lower-61.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: exoo-tatarevic-2015
+notes: Exoo and Tatarevic, Table 2 and Section 3.3.4. Codex converted the three graph6 color
+  classes at https://www.ramseygraphs.org/coloring/3-3-6-60-1 to edge order.

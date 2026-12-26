@@ -1,0 +1,12 @@
+constant: three-color-ramsey-5-5-10
+bound: lower
+value: 1941
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-5-5-10-lower-1941.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: courties-2026-atlas-v23
+notes: Codex converted the first row in Julien Courties’s Atlas v23, library/Atome_Modele.txt,
+  ATOME 5,5,10 with 1939 digits. Edge (i,j), i < j, takes digit j - i, counting from 1.

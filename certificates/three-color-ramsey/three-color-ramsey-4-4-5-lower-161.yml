@@ -1,0 +1,12 @@
+constant: three-color-ramsey-4-4-5
+bound: lower
+value: 161
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-4-4-5-lower-161.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: mitchell-2026-blowups
+notes: Codex converted the graph6 color classes uploaded by Will Mitchell at https://www.ramseygraphs.org/coloring/4-4-5-160-1
+  to upper-triangle edge order.

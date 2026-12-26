@@ -1,0 +1,12 @@
+constant: three-color-ramsey-3-4-5
+bound: lower
+value: 89
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-4-5-lower-89.txt.xz
+submitted_by: MinfengZhu
+date: '2026-12-26'
+source: exoo-2010-three-colors
+notes: Codex transcribed Geoffrey Exoo’s matrix at https://cs.indstate.edu/ge/RAMSEY/g345.88.20
+  by taking the strict upper triangle in row order.
