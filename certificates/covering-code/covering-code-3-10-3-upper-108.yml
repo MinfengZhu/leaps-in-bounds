@@ -1,0 +1,18 @@
+constant: covering-code-3-10-3
+bound: upper
+value: 108
+kind: witness
+witness:
+  format: codewords
+  data: 0000000000 2202012000 1121221000 2012112000
+  linear:
+  - '0212122100'
+  - '2210111010'
+  - '0010200001'
+notes: Four cosets of a ternary [10,3] linear code found by simulated annealing over
+  the 2187 syndromes. This certifies the historical bound of 108. OpenAI Codex generated and checked the witness.
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26

@@ -1,0 +1,22 @@
+constant: covering-code-3-12-3
+bound: upper
+value: 729
+kind: witness
+witness:
+  format: codewords
+  data: '000000000000'
+  linear:
+  - '221000000000'
+  - '120100000000'
+  - '000022100000'
+  - '000012010000'
+  - '000000002210'
+  - '000000001201'
+notes: >-
+  The direct sum of three ternary [4,2,3] Hamming codes has
+  covering radius three. This verifies the historical upper bound 729. OpenAI Codex generated and checked the witness.
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
