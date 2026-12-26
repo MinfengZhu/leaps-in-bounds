@@ -1,0 +1,22 @@
+constant: coil-in-the-box-14
+bound: lower
+value: 5944
+kind: witness
+witness:
+  format: transitions
+  file: coil-in-the-box-14-lower-5944.txt
+submitted_by: MinfengZhu
+date: 2026-12-26
+notes: >-
+  OpenAI Codex extracted Q9 paths from the Q12–Q15 snake and coil
+  certificates, generated additional paths using coordinate isometries and
+  local endpoint rerouting, and searched for compatible paths in adjacent
+  outer blocks. A branch-and-bound search assembled larger subcubes
+  using different Gray codes and coordinate permutations.
+  Seyed Rastin Aydin directed the project in which Claude Opus 5.6
+  (Anthropic) found the original Q12 and Q13 snakes
+  (https://github.com/rastinmajzoob/snake-in-the-box-2986). Inputs also
+  include the derivatives by pinetail-a building on Tessera868’s work.
+  The modified transitions remain under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). This does not relicense
+  the source data under MIT.
