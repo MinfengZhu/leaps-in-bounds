@@ -650,9 +650,3 @@ covering-design:
   - "arXiv was searched through 2026-12-17: Krug (arXiv:2607.23766) proves C(12,6,4) = 41, after the freeze, with C(13,7,5) >= 77 and C(14,8,6) >= 135 as corollaries; Bertram's independent proof is self-archived on GitHub only. Requeijo (arXiv:2610.31696) and Horsley and Singh (arXiv:1706.06825) have nothing in range."
 
   - "coveringrepository.com, the successor site (blocked to automated access), was read only as a table of sizes the user downloaded (CoveringRepositoryArchiveVKT.txt): it agrees with the repository on every size in range except C(15,7,5) <= 186 (the repository has 189). That bound is recorded with the date of a download of the same table, 2026-10-24, read in van-staden-2026-covering-design-records; its finder isn't known here."
-three-color-ramsey:
-  status: partial
-  reviewed: 2026-12-26
-  sources: [codish-et-al-2015-r433]
-  gaps:
-  - "Reviewed the history of R(3,3,4) summarized on p. 1 only. Earlier bounds and other triples still need a systematic review."

@@ -12360,13 +12360,15 @@ besevic-2026-hadamard-maxdet:
 
 piwakowski-1997-r433:
   string: "K. Piwakowski, On Ramsey number R(4, 3, 3) and triangle-free edge-chromatic graphs in three colors, Discrete Mathematics 164 (1997), 243–249."
-  date: "1997-02-10"
+  date: "1994"
+  notes: "The 1994 announcement of the upper bound 32 appears in Small Ramsey Numbers, DS1 (1994), p. 9, [Piw2] on p. 24. https://www.cs.rit.edu/~spr/ElJC/ejcram1.pdf#page=9 The journal version appeared in 1997."
   url: "https://www.sciencedirect.com/science/article/pii/S0012365X9600057X"
   added_by: MinfengZhu
 
 piwakowski-radziszowski-1998-r334:
   string: "K. Piwakowski and S. P. Radziszowski, 30 ≤ R(3, 3, 4) ≤ 31, Journal of Combinatorial Mathematics and Combinatorial Computing 27 (1998), 135–141."
-  date: "1998"
+  date: "1996"
+  notes: "The upper bound 31 already appears in Small Ramsey Numbers, DS1 revision 3 (1996), p. 9, [PR] on p. 25. https://www.cs.rit.edu/~spr/ElJC/ejcram3.pdf#page=9 The journal version appeared in 1998."
   url: "https://repository.rit.edu/article/650/"
   added_by: MinfengZhu
 
