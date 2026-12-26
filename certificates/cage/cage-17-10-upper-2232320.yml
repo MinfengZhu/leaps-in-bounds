@@ -1,0 +1,23 @@
+constant: cage-17-10
+bound: upper
+value: 2232320
+kind: witness
+witness:
+  format: generator
+  file: cage-17-10-upper-2232320.py
+  output: sparse6
+  automorphisms: true
+  output_sha256: "3a581225951b18b637e064494c1bdde6e3c6751d4acb12b4184708fa21e76c04"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  Adapted calderaprime's cage-17-11-upper-2232832. In H(16) delete the full radius-three ball of the
+  line spanned by e_c and e_g. All 17 branches now have the same depth. The 16 children of each
+  deleted vertex at depth three are paired using the same central root involution with parameter 1. A
+  single new edge has alternative paths of length at least ten. Paths between endpoints in distinct
+  boundary groups in the remaining graph have length at least four by the original girth 12. Reusing
+  the involution allows 10-cycles. Five automorphisms preserve the matching. OpenAI Codex devised and
+  checked this variant.

@@ -1,0 +1,23 @@
+constant: cage-18-10
+bound: upper
+value: 3012282
+kind: witness
+witness:
+  format: generator
+  file: cage-18-10-upper-3012282.py
+  output: sparse6
+  automorphisms: true
+  output_sha256: "c001184f4eaa13a6ae371c2f9a8e0c7822c70128162f431ea7a887e85cb7de9b"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  Adapted the hexagon and encoding routines of calderaprime's cage-18-11-upper-3016986. Excise all
+  4914 lines of the elliptic section b=3e of H(17). On each generic line pair consecutive projective
+  ratios [a:e]. On exceptional lines interchange the two axes and pair the other points by negating
+  (c,d). The two elementary SL(2,17) generators acting on (c,d) and contragrediently on (f,g) preserve
+  these pairs. A new edge shortens a two-step path to one. Distinct deleted lines are opposite, so a
+  cycle using two new edges has length at least 2+4+4=10. OpenAI Codex devised and checked this
+  variant.
