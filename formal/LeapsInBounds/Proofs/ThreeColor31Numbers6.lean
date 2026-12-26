@@ -1,0 +1,14 @@
+module
+public import LeapsInBounds.Proofs.ThreeColor31Masks
+import all LeapsInBounds.Proofs.ThreeColorFlag31
+namespace LeapsInBounds.Proofs.ThreeColorFlag.Links
+set_option maxHeartbeats 0
+public theorem num14_6 : score 14 2951269872456538242698917595937761014487619673854529882855579910682 ≤ linkCap 14 := by decide +kernel
+public theorem num14_14 : score 14 2344087955487651907621308565786964853300136409241821629319089815750 ≤ linkCap 14 := by decide +kernel
+public theorem num14_22 : score 14 1479332752501005701386480615547394638681689589230689620725766882818 ≤ linkCap 14 := by decide +kernel
+public theorem num14_30 : score 14 2567871051784744119259775176987442523121254868148834918588581151952 ≤ linkCap 14 := by decide +kernel
+public theorem num14_38 : score 14 694415025625998366198738701415315969353899869860785764904370241922 ≤ linkCap 14 := by decide +kernel
+public theorem num14_46 : score 14 1743070001939977294752123856738801448763320724966739828191608712192 ≤ linkCap 14 := by decide +kernel
+public theorem num14_54 : score 14 1372784738044600964869617877041728805756413091185926467811396297344 ≤ linkCap 14 := by decide +kernel
+public theorem num14_62 : score 14 64587830347423927593760092205496737310038984591798674353836537920 ≤ linkCap 14 := by decide +kernel
+end LeapsInBounds.Proofs.ThreeColorFlag.Links
