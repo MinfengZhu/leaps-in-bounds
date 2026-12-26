@@ -1,0 +1,33 @@
+constant: three-color-ramsey-9-9-10
+bound: lower
+value: 20265
+kind: witness
+witness:
+  format: edge-coloring
+  url: https://github.com/MinfengZhu/leaps-in-bounds/blob/b4d6d206df84d099d5180548d531630b2fce2eeb/four-copy/witnesses/three-color-ramsey-9-9-10-lower-20265.txt.xz
+  sha256: "82ebf477405117b1a3d1aed3aaa3034f25c071acbcdd9b85de07cdaa6599b589"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  Applied Xu, Xie, Exoo and Radziszowski (2004), Corollary 5,
+  equation (15), to Adam Karabatakis's three-color-ramsey-5-9-9-lower-5067.
+  OpenAI Codex built four layers on the 5066 seed vertices. In seed color
+  numbering, give distinct originals on opposite layers color 0, and
+  copies of the same original color 2 on opposite layers and 0 otherwise.
+  Other edges retain their seed color. Sort the resulting forbidden
+  clique orders, relabeling colors accordingly. Construction and full
+  edge check by OpenAI Codex. The four-copy rule is from the literature.
+attestation:
+  by: OpenAI Codex (local run for MinfengZhu)
+  checker: https://github.com/MinfengZhu/leaps-in-bounds/blob/b4d6d206df84d099d5180548d531630b2fce2eeb/four-copy/validate.py
+  evidence: https://github.com/MinfengZhu/leaps-in-bounds/blob/b4d6d206df84d099d5180548d531630b2fce2eeb/four-copy/witnesses/three-color-ramsey-9-9-10-lower-20265.txt.xz
+  command: python -B four-copy/validate.py 9-9-10
+  notes: >-
+    Run from the pinned evidence repository root. The script rechecks the
+    seed using the original construction-specific checker, checks the
+    hypotheses and conclusion of the four-copy rule, and checks every
+    edge of the expanded witness. See four-copy/PROOF.md for the clique
+    argument. The expanded coloring has 205304716 edges.
