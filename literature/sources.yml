@@ -12357,3 +12357,22 @@ besevic-2026-hadamard-maxdet:
   notes: "Not peer reviewed. Seven explicit 3-normalized Hadamard matrices for n = 81, 89, 93, 97, 105, 109 and 117 with Lean 4 + Mathlib, Python Bareiss, and C99 CRT verification (https://github.com/ivan-fr/hadamard-maxdet-records-lean4/tree/37360c4582eaf82947a2079c5b46da425e86c6fb). Improves on mizopl-2026-hadamard-maxdet at n = 81 (μ = 204), n = 105 (μ = 290), and n = 109 (μ = 315, provably optimal among 3-normalized constructions); matches it at n = 89, 93, 97 and 117."
   added_by: pinetail-a
 
+
+piwakowski-1997-r433:
+  string: "K. Piwakowski, On Ramsey number R(4, 3, 3) and triangle-free edge-chromatic graphs in three colors, Discrete Mathematics 164 (1997), 243–249."
+  date: "1997-02-10"
+  url: "https://www.sciencedirect.com/science/article/pii/S0012365X9600057X"
+  added_by: MinfengZhu
+
+piwakowski-radziszowski-1998-r334:
+  string: "K. Piwakowski and S. P. Radziszowski, 30 ≤ R(3, 3, 4) ≤ 31, Journal of Combinatorial Mathematics and Combinatorial Computing 27 (1998), 135–141."
+  date: "1998"
+  url: "https://repository.rit.edu/article/650/"
+  added_by: MinfengZhu
+
+codish-et-al-2015-r433:
+  string: "M. Codish, M. Frank, A. Itzhakov and A. Miller, Computing the Ramsey Number R(4,3,3) using Abstraction and Symmetry breaking, arXiv:1510.08266."
+  date: "2015-10-28"
+  url: "https://arxiv.org/abs/1510.08266"
+  notes: "The abstract gives the exact value 30. The introduction on page 1 attributes the lower bound 30 and the upper bounds 32 and 31 to references [7], [11] and [12]."
+  added_by: MinfengZhu

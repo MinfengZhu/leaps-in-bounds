@@ -1,3 +1,7 @@
 constant,lower_bound,upper_bound,source,via
 three-color-ramsey-3-7-7,609,,xu-xie-e-r-2004,
 three-color-ramsey-3-7-7,674,,rowley-2022,
+three-color-ramsey-3-3-4,30,,kalbfleisch-1966,codish-et-al-2015-r433
+three-color-ramsey-3-3-4,,32,piwakowski-1997-r433,codish-et-al-2015-r433
+three-color-ramsey-3-3-4,,31,piwakowski-radziszowski-1998-r334,codish-et-al-2015-r433
+three-color-ramsey-3-3-4,,30,codish-et-al-2015-r433,
