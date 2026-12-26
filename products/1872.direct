@@ -1,0 +1,5 @@
+PASS automorphism of order 39 on 1872 vertices
+PASS color 0 avoids K4 in 0.00209801s
+PASS color 1 avoids K7 in 0.477751s
+PASS color 2 avoids K10 in 58.3491s
+PASS all

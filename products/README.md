@@ -33,3 +33,17 @@ All seed graphs are from [Leaps in Bounds](https://github.com/daniel-munro/leaps
 ## Join
 
 Start with the 8568-vertex (7,8,9) coloring checked by many.py, and the 218-vertex (7,8) graph of Tatarevic from ramsey-7-8-lower-219. Use colors 0 and 1 within this second graph. All cross edges have color 2. A clique in either of the first two colors lies in one part. A clique in the last color has at most eight vertices in the first part and one in the second. The checker rechecks both parts and the full concatenation.
+
+## Independent exhaustive checks
+
+A second check reads the expanded coloring, directly verifies a simultaneous cyclic shift in every block, and searches for forbidden cliques in all three colors. In a putative clique, rotate one vertex from the first occupied block to the start of that block. This gives a clique whose least vertex is the first vertex in a block. The checker tries every such root and enumerates its forward cliques using bitsets. It works directly from the output and does not use the seed or product rule.
+
+From the products directory, run
+
+```sh
+g++ -std=c++17 -O3 -march=native -fopenmp direct.cpp -o direct
+xz -dc three-color-ramsey-4-6-10-lower-1393.txt.xz | OMP_NUM_THREADS=4 ./direct 1392 29 4 6 10
+xz -dc three-color-ramsey-4-7-10-lower-1873.txt.xz | OMP_NUM_THREADS=4 ./direct 1872 39 4 7 10
+```
+
+Both completed successfully. The logs 1392.direct and 1872.direct include the color-by-color timings.
