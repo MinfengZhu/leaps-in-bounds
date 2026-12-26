@@ -1,0 +1,30 @@
+constant: three-color-ramsey-9-9-10
+bound: lower
+value: 23689
+kind: witness
+witness:
+  format: edge-coloring
+  url: https://github.com/MinfengZhu/leaps-in-bounds/blob/5d76e9553ae91451e1074daa1dc9272dd40b58f9/four-copy/witnesses/three-color-ramsey-9-9-10-lower-23689.txt.xz
+  sha256: "5d77eae9f68f862ffbeed8511b3261b102154a9c45bde44944236939a0e09e94"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  Applied the 12-layer Jang/Beisel pattern, as implemented in
+  Adam Karabatakis's copy_checks.py, to his verified seed
+  three-color-ramsey-3-9-9-lower-1975. OpenAI Codex searched
+  over seed and layer choices and checked the resulting coloring.
+  The finite pattern check yields clique caps 8, 8, 9 in
+  seed color order. Colors in the output are sorted by these caps.
+attestation:
+  by: OpenAI Codex (local run for MinfengZhu)
+  checker: https://github.com/MinfengZhu/leaps-in-bounds/blob/5d76e9553ae91451e1074daa1dc9272dd40b58f9/four-copy/many.py
+  evidence: https://github.com/MinfengZhu/leaps-in-bounds/blob/5d76e9553ae91451e1074daa1dc9272dd40b58f9/four-copy/witnesses/three-color-ramsey-9-9-10-lower-23689.txt.xz
+  command: python -B four-copy/many.py 9-9-10
+  notes: >-
+    From the pinned repository root, check the original seed, the
+    red clique recurrence, the blue label cover and all 280548828
+    edges of the expanded coloring. See four-copy/PROOF.md for the
+    argument justifying the template verification.

@@ -1,11 +1,10 @@
-constant: three-color-ramsey-9-9-10
+constant: three-color-ramsey-7-9-9
 bound: lower
-value: 20265
+value: 11425
 kind: witness
 witness:
   format: edge-coloring
-  url: https://github.com/MinfengZhu/leaps-in-bounds/blob/b4d6d206df84d099d5180548d531630b2fce2eeb/four-copy/witnesses/three-color-ramsey-9-9-10-lower-20265.txt.xz
-  sha256: "82ebf477405117b1a3d1aed3aaa3034f25c071acbcdd9b85de07cdaa6599b589"
+  file: three-color-ramsey-7-9-9-lower-11425.txt.xz
 submitted_by:
   github: MinfengZhu
   name: Minfeng Zhu
@@ -13,8 +12,8 @@ submitted_by:
 date: 2026-12-26
 notes: >-
   Applied Xu, Xie, Exoo and Radziszowski (2004), Corollary 5,
-  equation (15), to Adam Karabatakis's three-color-ramsey-5-9-9-lower-5067.
-  OpenAI Codex built four layers on the 5066 seed vertices. In seed color
+  equation (15), twice to Adam Karabatakis's three-color-ramsey-3-7-7-lower-715 via the 2856-vertex (5,7,8) coloring.
+  OpenAI Codex built four layers on the 2856 seed vertices. In seed color
   numbering, give distinct originals on opposite layers color 0, and
   copies of the same original color 2 on opposite layers and 0 otherwise.
   Other edges retain their seed color. Sort the resulting forbidden
@@ -22,12 +21,12 @@ notes: >-
   edge check by OpenAI Codex. The four-copy rule is from the literature.
 attestation:
   by: OpenAI Codex (local run for MinfengZhu)
-  checker: https://github.com/MinfengZhu/leaps-in-bounds/blob/b4d6d206df84d099d5180548d531630b2fce2eeb/four-copy/validate.py
-  evidence: https://github.com/MinfengZhu/leaps-in-bounds/blob/b4d6d206df84d099d5180548d531630b2fce2eeb/four-copy/witnesses/three-color-ramsey-9-9-10-lower-20265.txt.xz
-  command: python -B four-copy/validate.py 9-9-10
+  checker: https://github.com/MinfengZhu/leaps-in-bounds/blob/d8ba82067a4c1156b27b23a39a837c830699050a/four-copy/validate.py
+  evidence: https://github.com/MinfengZhu/leaps-in-bounds/blob/d8ba82067a4c1156b27b23a39a837c830699050a/four-copy/witnesses/three-color-ramsey-7-9-9-lower-11425.txt.xz
+  command: python -B four-copy/validate.py 7-9-9
   notes: >-
     Run from the pinned evidence repository root. The script rechecks the
     seed using the original construction-specific checker, checks the
     hypotheses and conclusion of the four-copy rule, and checks every
     edge of the expanded witness. See four-copy/PROOF.md for the clique
-    argument. The expanded coloring has 205304716 edges.
+    argument. The expanded coloring has 65248176 edges.
