@@ -60,3 +60,23 @@ For an ordinary pair at distance `d = M b + r`, the additive label `D = b + h(r)
 Write `t,a,b` for the maximum allowed clique sizes in colors C, A, B of an `N`-vertex input, with `t >= 1` and `a,b >= 3`. Apply the four-copy rule twice, raising A then B and doubling the C limit each time. For each cyclic row and column shift of `CCCC/BBAA/BBBB/AABB`, add `t` vertices whose colors to the 16 layers follow that shift. Join two added vertices in A if their sets of A-layers are disjoint, and in C otherwise. This gives `16N + 16t` vertices with limits `4t,a+1,b+1`.
 
 To lower the C limit by one, the order of operations matters. Taking the C-neighborhood after adding the vertices gives `9d + 7N + 4 + 4t` vertices for an original C-degree `d`. Taking it first, then adding `16t-4` vertices with [two changes to the incidence rules](https://github.com/karabou1/leaps-in-bounds/blob/e48dabefce4caf825f6237dc56fc9fb67626451c/ramsey/LIFTS.md), gives `9d + 7N + 16t`. For `N = 714, d = 204, t = 2` the second order retains 6,866 vertices instead of 6,846.
+
+## Four-root integer inequalities for the (3,3,4) upper bound
+
+On 31 vertices, order four roots and assign a weight to each of their
+27 possible extensions. For each unordered pair of extensions with weights
+$x,y$, charge $x^2+y^2+52xy$. The sum over pairs is 26 times the square
+of the sum of the weights. This lets a numerical search for positive
+semidefinite matrices produce a certificate checked with integers. Round
+the factors and recheck every local inequality after rounding.
+
+For a green neighborhood, project the triangle-free three-coloring onto
+the green edges only. Keep all three choices for which color becomes green
+when a classification permits a color permutation. This reduces the
+five-subset sums to 68 masks across orders 14 through 16. For the six-vertex
+check, branch on edges in increasing order of the larger endpoint. A
+permutation that already improves the assigned prefix prunes a whole
+subtree. The proof stores the search tree in preorder and reconstructs
+the pruning witnesses in Lean. It checks all 6,084 representatives using
+at most 18 integer factors per root type. The decoder only produces
+candidate data. The kernel checks coverage and the resulting inequalities.

@@ -1,0 +1,15 @@
+constant: three-color-ramsey-3-3-4
+bound: upper
+value: 31
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.ThreeColorUpper31
+  theorem: LeapsInBounds.Proofs.ThreeColorRamseyRecurrence.upper31
+submitted_by: MinfengZhu
+date: 2026-12-26
+notes: >-
+  OpenAI Codex produced this formal proof by searching for integer
+  flag inequalities and checking finite classifications in Lean.
+  The theorem states LeapsInBounds.ThreeColorRamsey.UpperBound 3 3 4 31
+  directly. All finite checks use kernel-checked proofs.
+  This certifies a weaker upper bound than the published exact value of 30.
