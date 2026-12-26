@@ -1,6 +1,6 @@
 from pathlib import Path
 import numpy as np,lzma,sys,time
-cases={'3-7-7':715,'3-9-9':1975,'5-7-7':1827,'5-9-9':5067}
+cases={'5-7-8':2857,'3-7-7':715,'3-9-9':1975,'5-7-7':1827,'5-9-9':5067}
 def expand(triple,lb):
  a,b,c=map(int,triple.split('-'));n=lb-1
  seed=Path(f'witnesses/three-color-ramsey-{triple}-lower-{lb}.txt.xz')

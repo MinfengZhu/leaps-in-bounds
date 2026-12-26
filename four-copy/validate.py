@@ -10,6 +10,7 @@ import check_distance
 import check_seed
 
 CASES = {
+    '7-9-9': ('5-7-8', 2857, 11425),
     '5-7-8': ('3-7-7', 715, 2857),
     '5-9-10': ('3-9-9', 1975, 7897),
     '7-8-9': ('5-7-7', 1827, 7305),
@@ -23,7 +24,10 @@ def require(flag):
 def check(key):
     source,value,goal=CASES[key]
     p=path(source,value)
-    if source.startswith('3-'):
+    if source in CASES:
+        check(source)
+        digits=lzma.decompress(p.read_bytes())[:-1]
+    elif source.startswith('3-'):
         digits=check_seed.verify(p.read_bytes(),101 if value==715 else 281)
     else:
         label,_,h=check_distance.verify(p,source+'-'+str(value))
