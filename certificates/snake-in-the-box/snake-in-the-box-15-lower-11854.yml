@@ -1,0 +1,19 @@
+constant: snake-in-the-box-15
+bound: lower
+value: 11854
+kind: witness
+witness:
+  format: transitions
+  file: snake-in-the-box-15-lower-11854.txt
+submitted_by: MinfengZhu
+date: 2026-12-26
+notes: >-
+  OpenAI Codex split the Q13–Q15 snakes and coils into Q9 paths, aligned
+  the two classes of paths by XOR translations, and used CP-SAT to
+  recombine compatible paths along a hypercube traversal. The original
+  Q13 snake was found by Claude Opus 5.6 (Anthropic) in a project directed
+  by Seyed Rastin Aydin (https://github.com/rastinmajzoob/snake-in-the-box-2986).
+  The input paths also include the Q13–Q15 derivatives by pinetail-a,
+  building on Tessera868's work. This modified transition sequence is
+  distributed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+  This does not relicense the source data under MIT.
