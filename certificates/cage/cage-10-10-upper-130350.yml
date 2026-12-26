@@ -1,0 +1,25 @@
+constant: cage-10-10
+bound: upper
+value: 130350
+kind: witness
+witness:
+  format: generator
+  file: cage-10-10-upper-130350.py
+  output: sparse6
+  output_sha256: "0bb299065776aa38ad283835bc209499a4116c50f31b2019a8c55ee2ebffa16c"
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-26
+notes: >-
+  OpenAI Codex started from calderaprime's cage-10-11-upper-132747
+  and excised 2397 vertices, adapting the neighbor-pairing method of
+  akfldk1028. At each candidate center the search grew all branches to
+  depth five. Two neighbors can be paired if their branches have no
+  common endpoint there, since a shorter alternate path would contradict
+  the previous girth. The matching was checked again on the evolving
+  graph before deletion. A cycle using two or more edges of one matching
+  has length at least ten since distinct neighbors of the center are
+  at distance at least eight without it. CUTS encodes the vertex
+  deletions and the ranks of the corresponding perfect matchings.
